@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="calculadora">
+    <input type="text" id="visor" class="visor" value="0" readonly aria-label="Visor da calculadora">
+
+    <section class="teclado">
+      <button class="tecla tecla-funcao" data-acao="limpar">AC</button>
+      <button class="tecla tecla-funcao" data-acao="inverter">+/-</button>
+      <button class="tecla tecla-funcao" data-acao="porcentagem">%</button>
+      <button class="tecla tecla-operacao" data-operacao="/">÷</button>
+
+      <button class="tecla" data-numero="7">7</button>
+      <button class="tecla" data-numero="8">8</button>
+      <button class="tecla" data-numero="9">9</button>
+      <button class="tecla tecla-operacao" data-operacao="*">×</button>
+
+      <button class="tecla" data-numero="4">4</button>
+      <button class="tecla" data-numero="5">5</button>
+      <button class="tecla" data-numero="6">6</button>
+      <button class="tecla tecla-operacao" data-operacao="-">−</button>
+
+      <button class="tecla" data-numero="1">1</button>
+      <button class="tecla" data-numero="2">2</button>
+      <button class="tecla" data-numero="3">3</button>
+      <button class="tecla tecla-operacao" data-operacao="+">+</button>
+
+      <button class="tecla tecla-zero" data-numero="0">0</button>
+      <button class="tecla" data-acao="decimal">,</button>
+      <button class="tecla tecla-operacao" data-acao="igual">=</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
